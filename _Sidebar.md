@@ -6,7 +6,7 @@
 🤞 **Rules** 🤞
 * [Ground Rule]()
 * [Git Rules]()
-* [코딩 컨벤션]()
+* [코딩 컨벤션](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring/wiki/Ground-Rule)
 ---
 🗒 **스프린트 계획** 🗒
 
