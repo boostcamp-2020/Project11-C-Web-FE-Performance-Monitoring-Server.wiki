@@ -13,6 +13,7 @@
 
 ---
 🙋‍♂️ **데일리 스크럼** 🙋‍♀️
+
 *[1주차 데일리 스크럼](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/1%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 
 ---
