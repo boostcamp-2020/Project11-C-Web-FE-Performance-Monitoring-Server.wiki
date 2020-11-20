@@ -17,3 +17,4 @@
 
 ---
 📚 **회고** 📚
+* [1주차 회고](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
