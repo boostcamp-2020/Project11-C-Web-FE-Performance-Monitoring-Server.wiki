@@ -25,7 +25,8 @@ mongodb 완전 초기화 하고 컨테이너 새로 생성하고 싶으면 /dock
 
 ### 편한방법
 vscode extension docker설치
+![docker설치](https://user-images.githubusercontent.com/22471977/99936925-aff83600-2da7-11eb-962f-f9099a22d361.PNG)
 /docker 디렉토리의 docker-compose.yml 오른쪽 클릭 -> compose down/restart/up 
-
+![dockervscode](https://user-images.githubusercontent.com/22471977/99936927-b090cc80-2da7-11eb-9309-9ff94a59456a.png)
 
   
