@@ -2,6 +2,7 @@
 * [HOME](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring/wiki)
 * [프로젝트 개요 및 요구사항](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 * [프로젝트 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84(%EA%B0%84%EB%9E%B5))
+* [DB 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/DB-%EC%84%A4%EA%B3%84)
 * [API 명세]
 ---
 🤞 **Rules** 🤞
