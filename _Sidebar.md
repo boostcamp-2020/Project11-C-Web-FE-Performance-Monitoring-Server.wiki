@@ -4,6 +4,7 @@
 * [프로젝트 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84(%EA%B0%84%EB%9E%B5))
 * [DB 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/DB-%EC%84%A4%EA%B3%84)
 * [API 명세]
+* [docker-compose로 mongodb 설치하기](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/docker-compose-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95(mongodb-docker-%EC%84%A4%EC%B9%98))
 ---
 🤞 **Rules** 🤞
 * [Ground Rule](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring/wiki/Ground-Rule)
