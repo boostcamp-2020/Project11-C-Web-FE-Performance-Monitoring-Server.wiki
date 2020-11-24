@@ -6,24 +6,33 @@
 {
     name: {
         type: String,
-        trim: true, 
-    }, 
+        trim: true,
+    },
     email: {
         type: String,
         trim: true,
-    }, 
+    },
     imageURL: {
         type: String,
         trim: true,
     },
     oauthId: {
-        typs: ??,
-        trim: true, 
-    }, 
-    status: {
-        type: ??
+        type: String,
+        trim: true,
     },
-   // recentProject: {}
+    status: {
+        type: Boolean,
+    },
+    projects: [
+       {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: 'Projects',
+       },
+    ],
+    recentProject: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Projects',
+    }
 }
 ```
 
@@ -37,6 +46,12 @@
         trim: true, 
     },
     description: {
+        type: String,
+    },
+    type: {
+        type: String,
+    },
+    dsn: {
         type: String,
     },
     owner: {
