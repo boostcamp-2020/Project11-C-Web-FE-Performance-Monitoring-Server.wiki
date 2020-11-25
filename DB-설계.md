@@ -69,10 +69,10 @@
             type: mongoose.Schema.Types.ObjectId, 
             ref: "Issue",
         }
-    ],
-    {
-        timestamps: true
-    }
+    ]
+},
+{
+    timestamps: true
 }
 ```
 
@@ -92,10 +92,10 @@
     },
     comments: [
         commentSchema
-    ],
-    {
-        timestamps: true
-    }
+    ]
+},
+{
+    timestamps: true
 }
 ```
 
@@ -110,10 +110,10 @@
     writer: {
       	type: mongoose.Schema.Types.ObjectId, 
         ref: "User",
-    },
-    {
-        timestamps: true
     }
+},
+{
+    timestamps: true
 }
 ```
 
