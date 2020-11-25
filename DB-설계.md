@@ -48,7 +48,7 @@
     description: {
         type: String,
     },
-    type: {
+    framework: {
         type: String,
     },
     dsn: {
