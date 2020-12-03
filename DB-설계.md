@@ -76,44 +76,70 @@
 }
 ```
 
+
+**ErrorEvent**
+``` javascript
+{
+  content: String,
+  errArea: mongoose.Schema.Types.Mixed,
+  date: {
+    type: Date,
+    default: Date.now,
+  },
+  userInfo: {},
+  tags: [[String, String]],
+  hash: String,
+}
+```
+
+
+
 **Issue**
 
 ```javascript
-// 매우 많이 수정 될 예정
-
-{
+ {
+    projectId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Project',
+    },
+    groupHash: {
+      type: String,
+    },
     title: {
-        type: String,
-        required: true, 
-        trim: true, 
+      type: String,
+      required: true,
+      trim: true,
     },
     description: {
-        type: String,
+      type: String,
     },
-    comments: [
-        commentSchema
-    ]
-},
-{
-    timestamps: true
-}
+    errorEvents: [ErrorEventSchema],
+
+    comments: [CommentSchema],
+  },
+  {
+    timestamps: true,
+  }
 ```
 
 **Comment**
 
 ```javascript
-{
+  {
     description: {
-        type: String,
-        required: true,  
-    }, 
+      type: String,
+      required: true,
+    },
     writer: {
-      	type: mongoose.Schema.Types.ObjectId, 
-        ref: "User",
-    }
-},
-{
-    timestamps: true
-}
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+    },
+    targetIssue: {
+      type: String,
+    },
+  },
+  {
+    timestamps: true,
+  }
 ```
 
