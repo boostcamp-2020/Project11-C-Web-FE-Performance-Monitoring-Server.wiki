@@ -1,6 +1,6 @@
 ## 설치방법
-node 기반 :  `npm install @acent/node` or  ` yarn add @acent/node `
-react :   `npm install @acent/react` or  ` yarn add @acent/react`
+node 기반 :  `npm install @acent/node` or  ` yarn add @acent/node `  
+react :   `npm install @acent/react` or  ` yarn add @acent/react`  
 
 ## express.js
 
