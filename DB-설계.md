@@ -39,55 +39,65 @@
 **Project**
 
 ```javascript
-{
+ {
     title: {
-        type: String,
-        required: true, 
-        trim: true, 
+      type: String,
+      required: true,
+      trim: true,
     },
     description: {
-        type: String,
+      type: String,
     },
     framework: {
-        type: String,
+      type: String,
     },
     dsn: {
-        type: String,
+      type: String,
     },
     owner: {
-            type: mongoose.Schema.Types.ObjectId, 
-            ref: "User",
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
     },
     members: [
-        {
-            type: mongoose.Schema.Types.ObjectId, 
-            ref: "User",
-        }
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'User',
+      },
     ],
     issues: [
-        {
-            type: mongoose.Schema.Types.ObjectId, 
-            ref: "Issue",
-        }
-    ]
-},
-{
-    timestamps: true
-}
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Issue',
+      },
+    ],
+  },
+  {
+    timestamps: true,
+  }
 ```
 
 
 **ErrorEvent**
 ``` javascript
 {
+  name: String,
+  message: String,
+  stack: String,
   content: String,
+  issueId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'Issue',
+  },
+  projectId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'Project',
+  },
   errArea: mongoose.Schema.Types.Mixed,
   date: {
     type: Date,
     default: Date.now,
   },
-  userInfo: {},
-  tags: [[String, String]],
+  tags: {},
   hash: String,
 }
 ```
@@ -98,6 +108,21 @@
 
 ```javascript
  {
+    name: {
+      type: String,
+      required: true,
+      trim: true,
+    },
+    resolved: {
+      type: Boolean,
+      default: false,
+    },
+    message: {
+      type: String,
+    },
+    stack: {
+      type: String,
+    },
     projectId: {
       type: mongoose.Schema.Types.ObjectId,
       ref: 'Project',
@@ -105,16 +130,16 @@
     groupHash: {
       type: String,
     },
-    title: {
-      type: String,
-      required: true,
-      trim: true,
+    errorEvents: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'ErrorEvent',
+      },
+    ],
+    assignee: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
     },
-    description: {
-      type: String,
-    },
-    errorEvents: [ErrorEventSchema],
-
     comments: [CommentSchema],
   },
   {
