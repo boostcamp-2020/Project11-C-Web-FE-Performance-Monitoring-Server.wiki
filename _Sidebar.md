@@ -24,6 +24,7 @@
 * [2주차 데일리 스크럼](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/2%EC%A3%BC%EC%9E%90-Daily-Scrum)
 * [3주차 데일리 스크럼](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/3%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 * [4주차 데일리 스크럼](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/4%EC%A3%BC%EC%B0%A8-Daily-Scrum)
+* [5주차 데일리 스크럼](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/5%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 ---
 📚 **회고** 📚
 * [1주차 회고](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
