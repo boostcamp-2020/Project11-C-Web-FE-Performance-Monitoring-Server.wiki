@@ -14,7 +14,6 @@
     },
     pwd: {
         type: String,
-        trim: true,
     },
     imageURL: {
         type: String,
