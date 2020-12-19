@@ -171,3 +171,38 @@
   }
 ```
 
+Alert
+``` javascript
+   alertType: {
+      type: mongoose.Schema.Types.Mixed,
+      required: true,
+    },
+
+    issue: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Issue',
+      default: null,
+    },
+
+    from: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Issue',
+      default: null,
+    },
+
+    to: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Issue',
+      default: null,
+    },
+    project: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Project',
+      required: true,
+    },
+  },
+  {
+    timestamps: true,
+  }
+
+``
