@@ -12,6 +12,10 @@
         type: String,
         trim: true,
     },
+    pwd: {
+        type: String,
+        trim: true,
+    },
     imageURL: {
         type: String,
         trim: true,
