@@ -4,7 +4,7 @@
 * [프로젝트 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EA%B3%84(%EA%B0%84%EB%9E%B5))
 * [DB 설계](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/DB-%EC%84%A4%EA%B3%84)
 * [프로젝트 구조](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
-* [API 명세]
+* [기술 특장점](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 * [피드백 & 추후 과제](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/%ED%94%BC%EB%93%9C%EB%B0%B1-&-%EC%B6%94%ED%9B%84-%EA%B3%BC%EC%A0%9C)
 * [docker-compose로 mongodb 설치](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/docker-compose-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95(mongodb-docker-%EC%84%A4%EC%B9%98))
 * [sentry sdk에서 보내는 실제 json구조](https://github.com/boostcamp-2020/Project11-C-Web-FE-Performance-Monitoring-Server/wiki/sentry-sdk%EA%B0%80-%EB%B3%B4%EB%82%B4%EC%98%A4%EB%8A%94%EC%8B%A4%EC%A0%9C-json-%EA%B5%AC%EC%A1%B0)
